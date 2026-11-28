@@ -6,7 +6,7 @@ A Machine Learning application that predicts whether a loan application will be 
 
 - 🤖 Loan Approval Prediction
 - 📊 Data Preprocessing & Analysis
-- 💳 Financial & Applicant Data Analysis
+- 💳 Applicant & Financial Data Analysis
 - 🎯 Approval / Rejection Classification
 - 📈 Prediction Confidence Score
 - ⚡ Real-Time Prediction
@@ -18,7 +18,7 @@ Python • Pandas • NumPy • Scikit-learn • Streamlit
 
 🔬 Workflow
 
-Applicant Data → Preprocessing → ML Model → Approval/Rejected → Confidence Score
+Applicant Data → Preprocessing → ML Model → Approval / Rejection → Confidence Score
 
 👨‍💻 Project Type
 
